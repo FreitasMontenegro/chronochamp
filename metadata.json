@@ -1,0 +1,6 @@
+{
+  "name": "ChronoChamp Pro - Diagramador de Campeões",
+  "description": "Estúdio profissional de design e diagramação de pôsteres e infográficos esportivos históricos de campeões, com templates virgens de grid, banco de imagens PNG, alinhamento magnético, histórico Ctrl+Z e exportação vetorial e PDF para impressão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
